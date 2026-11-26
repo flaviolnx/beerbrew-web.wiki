@@ -55,19 +55,6 @@ This knowledge base pairs brewing theory directly with the workspace views in **
 * **⚙️ Equipment, 💧 Water, 🌡️ Fermentation & 🫧 Carbonation:** Create reusable profiles that populate your recipes and printable Brew Day Sheets.
 * **📓 Brew Logs & 🧮 Tools:** Record actual brew-day gravities and run quick strike water, refractometer, priming, and hydrometer corrections.
 
-## Sources
-
-This library draws primarily from:
-
-* John J. Palmer, *How to Brew*, 4th ed. (Brewers Publications, 2017)
-* Chris White & Jamil Zainasheff, *Yeast: The Practical Guide to Beer Fermentation* (Brewers Publications, 2010)
-* Ray Daniels, *Designing Great Beers* (Brewers Publications, 1996)
-* George Fix, *Principles of Brewing Science*, 2nd ed. (Brewers Publications, 1999)
-* Stan Hieronymus, *For the Love of Hops* (Brewers Publications, 2012)
-* Brewers Association, *Brewers Association Beer Style Guidelines*
-
-Full references for all pages are listed at the bottom of each individual page.
-
 ## Reference Appendices
 
 * [**Glossary**](Glossary) — Core brewing terminology and **beerbrew-web** application concepts.
