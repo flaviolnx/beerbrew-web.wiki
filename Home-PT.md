@@ -1,5 +1,11 @@
 🌐 **Language / Idioma:** [🇺🇸 English](Home) | [🇧🇷 Português](Home-PT) | [🇪🇸 Español](Home-ES)
 
+# 🍺 Yuki & Bomb's Crew Brew C.O. (`beerbrew-web`)
+
+<p align="center">
+  <img src="images/logo.png"  width="500">
+</p>
+
 # Visão Geral
 
 Ciência cervejeira prática fundamentada em literatura técnica — adaptada para os cervejeiros do **beerbrew-web** (**Yuki & Bomb's Crew Brew CO.**).
