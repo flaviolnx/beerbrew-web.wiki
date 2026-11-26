@@ -1,1 +1,0 @@
-This section is a reference for homebrewers who wants to know more and deep dive into the science behind beer brewing and apply it on thyer Recipes
