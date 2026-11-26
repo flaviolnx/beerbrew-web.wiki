@@ -1,3 +1,5 @@
+🌐 **Language / Idioma:** [🇺🇸 English](Ingredients-Deep-Dive) | [🇧🇷 Português](Ingredients-Deep-Dive-PT) | [🇪🇸 Español](Ingredients-Deep-Dive-ES)
+
 # Ingredients Deep Dive
 
 Fermentables, hops, yeast, adjuncts — ingredient science, quality, storage, and how to model choices in **beerbrew-web**.

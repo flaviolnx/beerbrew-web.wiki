@@ -1,3 +1,5 @@
+🌐 **Language / Idioma:** [🇺🇸 English](Quality-Control-and-Off-Flavor-Diagnostics) | [🇧🇷 Português](Quality-Control-and-Off-Flavor-Diagnostics-PT) | [🇪🇸 Español](Quality-Control-and-Off-Flavor-Diagnostics-ES)
+
 # Quality Control & Off-Flavor Diagnostics
 
 Sensory evaluation, common off-flavor fault signatures, root-cause matrix, and how to use **beerbrew-web** brew logs to accelerate diagnosis.

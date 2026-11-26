@@ -1,3 +1,5 @@
+🌐 **Language / Idioma:** [🇺🇸 English](Brewing-Fundamentals) | [🇧🇷 Português](Brewing-Fundamentals-PT) | [🇪🇸 Español](Brewing-Fundamentals-ES)
+
 # Brewing Fundamentals
 
 Grain-to-glass process overview, core brewing metrics, and the most impactful process controls.

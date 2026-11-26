@@ -1,3 +1,5 @@
+🌐 **Language / Idioma:** [🇺🇸 English](Water-Chemistry-and-Adjustments) | [🇧🇷 Português](Water-Chemistry-and-Adjustments-PT) | [🇪🇸 Español](Water-Chemistry-and-Adjustments-ES)
+
 # Water Chemistry & Adjustments
 
 Ions, alkalinity, mash pH, sulfate-to-chloride balance, and how to manage Water Profiles in **beerbrew-web** for consistent results.

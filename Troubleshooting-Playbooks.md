@@ -1,3 +1,5 @@
+🌐 **Language / Idioma:** [🇺🇸 English](Troubleshooting-Playbooks) | [🇧🇷 Português](Troubleshooting-Playbooks-PT) | [🇪🇸 Español](Troubleshooting-Playbooks-ES)
+
 # Troubleshooting Playbooks
 
 Step-by-step playbooks for the most common brewing problems, with root-cause decision trees, immediate containment actions, and next-batch prevention.

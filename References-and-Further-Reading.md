@@ -1,3 +1,5 @@
+🌐 **Language / Idioma:** [🇺🇸 English](References-and-Further-Reading) | [🇧🇷 Português](References-and-Further-Reading-PT) | [🇪🇸 Español](References-and-Further-Reading-ES)
+
 # References & Further Reading
 
 Brewing literature and technical sources used throughout the **beerbrew-web** Brewing Wiki.

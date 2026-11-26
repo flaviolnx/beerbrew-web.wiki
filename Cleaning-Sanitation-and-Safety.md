@@ -1,3 +1,5 @@
+🌐 **Language / Idioma:** [🇺🇸 English](Cleaning-Sanitation-and-Safety) | [🇧🇷 Português](Cleaning-Sanitation-and-Safety-PT) | [🇪🇸 Español](Cleaning-Sanitation-and-Safety-ES)
+
 # Cleaning, Sanitation & Safety
 
 Cleaning versus sanitizing, chemical concentrations, contact times, material compatibility, process hygiene checkpoints, and brewery safety guidance.

@@ -1,3 +1,5 @@
+🌐 **Language / Idioma:** [🇺🇸 English](Glossary) | [🇧🇷 Português](Glossary-PT) | [🇪🇸 Español](Glossary-ES)
+
 # Glossary
 
 Glossary of terms used in brewing and in the **beerbrew-web** application.

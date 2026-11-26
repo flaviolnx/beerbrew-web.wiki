@@ -1,3 +1,5 @@
+🌐 **Language / Idioma:** [🇺🇸 English](Fermentation-and-Yeast-Management) | [🇧🇷 Português](Fermentation-and-Yeast-Management-PT) | [🇪🇸 Español](Fermentation-and-Yeast-Management-ES)
+
 # Fermentation & Yeast Management
 
 Comprehensive guide to fermentation and yeast management for homebrewers using **beerbrew-web**.
