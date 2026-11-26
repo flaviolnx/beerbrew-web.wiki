@@ -1,5 +1,11 @@
 ### 🍺 beerbrew-web Wiki
 
+# 🍺 Yuki & Bomb's Crew Brew C.O. (`beerbrew-web`)
+
+<p align="center">
+  <img src="images/logo.png"  width="500">
+</p>
+
 🌐 **[🇺🇸 EN](Home) | [🇧🇷 PT](Home-PT) | [🇪🇸 ES](Home-ES)**
 
 <details open>
